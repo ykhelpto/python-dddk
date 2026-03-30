@@ -1,0 +1,66 @@
+[sys]
+#app name
+appName = dd_dk(260327)
+#app icon
+appIcon = exe_icon.png
+#截图存储路径
+saveDKFilePath = C:\Users\Administrator\Desktop\ddsc.png
+#目标设备编号
+dkDeviceIDPath = FKFBB19119153555
+#QTS 路径
+qtsPath = F:\QtScrcpy-win64-v1.0.3\QtScrcpy.exe
+wxPath = D:\Tencent\WeChat\[3.9.10.27]_tmp\WeChat.exe
+#指令文本
+dkText = 小爱打卡
+#打卡失败重新从主界面开始打卡
+stepDK1 = 主界面错误
+#打卡失败重新从工作区开始打卡
+stepDK2 = 工作区错误
+#尝试强制打卡，如果需要刷脸还是会导致打卡不通过
+stepDK3 = 强制打卡
+#再次截图
+stepDK4 = 截图
+#打卡成功
+stepStop = 通过
+#指令发送微信对象
+wxUserName = 文件传输助手
+[tipMsg]
+tip_1 = 打卡设备已经连接， 请稍后正在打卡中， 预计打卡耗时(40s)
+tip_2 = 初始化异常， 未找到打卡设备， 请手动打卡
+tip_3 = 已启动钉钉， 正在等待钉钉完全唤醒预计耗时(10s)
+tip_4 = 已跳转到工作台， 正在等待工作台完全唤醒预计耗时(5s)
+tip_5 = 已跳转到打卡界面， 正在等待自动打卡， 预计耗时(10s)
+tip_6 = 截图处理失败， 请手动打卡
+tip_7 = 打卡结束， 请稍后正在发送打卡截图， 预计耗时(6s)
+tip_8 = 上班时间到了请注意发送打卡指令
+tip_9 = 下班时间到了请注意发送打卡指令
+tip_10 = 正在准备跳转到工作区， 重新打卡
+tip_11 = 正在准备跳转到打卡界面， 重新打卡
+tip_12 = 正在准备强制打卡
+tip_13 = 核验通过， 正在结束打卡流程
+tip_14 = 打卡结束， 请审核...
+tip_15 = 再次打卡结束， 请审核...
+tip_16 = 强制打卡结束， 请审核...
+tip_17 = 打卡流程已结束
+tip_18 = 正在准备重新截图
+tip_19 = 手动截图结束， 请审核...
+[virtualXY]
+#横屏状态下，清除后台动作
+landscapeSwipeXStart = 900
+landscapeSwipeXEnd = 900
+landscapeSwipeYStart = 800
+landscapeSwipeYEnd = 300
+#竖屏状态下清除后台动作
+portraitSwipeXStart = 600
+portraitSwipeXEnd = 600
+portraitSwipeYStart = 1400
+portraitSwipeYEnd = 600
+#跳转到work界面
+DDToWorkX = 792
+DDToWorkY = 746
+#跳转到dk界面
+DDToDKX = 388
+DDToDKY = 607
+#点击中间dk按钮
+DDDKClickX = 861
+DDDKClickY = 1077

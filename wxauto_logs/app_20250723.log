@@ -1,0 +1,1345 @@
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 09:58:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 09:58:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:00:41 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:00:41 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:00:46 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:00:46 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:00:47 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:00:47 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:00:49 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:03:51 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:03:51 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:03:52 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:03:55 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:03:55 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:03:55 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:03:55 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:03:57 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:03:57 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:03:58 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:03:58 [wxauto] [DEBUG] [main.py:181]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:03:59 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:05:35 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:05:35 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:05:39 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:05:39 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:05:39 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:05:39 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:05:41 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:05:42 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:05:42 [wxauto] [DEBUG] [main.py:181]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:05:42 [wxauto] [DEBUG] [main.py:181]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:05:47 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:05:47 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:06:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:06:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:06:40 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:06:40 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:06:40 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:06:40 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:06:43 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:06:43 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:06:43 [wxauto] [DEBUG] [main.py:181]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:06:43 [wxauto] [DEBUG] [main.py:181]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:06:47 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:06:47 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:07:04 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:07:05 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:07:05 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:07:06 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:07:15 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:08:17 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:08:18 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:08:18 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:08:19 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:08:25 [wxauto] [DEBUG] [msg.py:79]  content: 111, length: 8
+2025-07-23 10:08:25 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 10:08
+2025-07-23 10:08:25 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 111
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:10:49 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:10:49 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:10:53 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:10:53 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:10:54 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:10:54 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:11:33 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:11:33 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:11:33 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:11:33 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:27:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:27:43 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:27:47 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:27:47 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:27:47 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:27:47 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:27:49 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:27:49 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:27:49 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:27:49 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:27:51 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:27:51 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:27:53 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:27:53 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:28:07 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:28:08 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:28:09 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:28:10 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:29:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:29:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:29:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:29:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:30:04 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-07-23 10:30:04 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 10:30
+2025-07-23 10:30:04 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-07-23 10:30:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:30:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:30:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:30:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:31:37 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:31:37 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:31:40 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:31:41 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:31:42 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:31:42 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:31:55 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-07-23 10:31:55 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-07-23 10:31:55 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-07-23 10:31:55 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-07-23 10:32:02 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:02 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:04 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:04 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:04 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:04 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:07 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:07 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:07 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:07 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:09 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:09 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:09 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:09 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:16 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:16 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:16 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:16 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:18 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:18 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:18 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:18 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:21 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:21 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:21 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:21 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:23 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:23 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:23 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:23 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:26 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:32:26 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:32:26 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:32:26 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:32:29 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:32:29 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:32:29 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:32:29 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:32:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:32:31 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-07-23 10:32:31 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-07-23 10:32:31 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-07-23 10:32:31 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-07-23 10:32:34 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-07-23 10:32:34 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-07-23 10:32:36 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-07-23 10:32:36 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-07-23 10:32:39 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-07-23 10:32:39 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-07-23 10:32:39 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-07-23 10:32:39 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-07-23 10:32:41 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-07-23 10:32:41 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-07-23 10:32:41 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-07-23 10:32:41 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-07-23 10:32:44 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-07-23 10:32:44 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-07-23 10:32:44 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-07-23 10:32:44 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-07-23 10:32:51 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:51 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:51 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:51 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:53 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:53 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:32:53 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:53 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:32:56 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:56 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:56 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:56 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:58 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:58 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:32:58 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:32:58 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:33:01 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:33:01 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:33:01 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:33:01 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:33:05 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:33:05 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:39:36 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:39:36 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:39:40 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:39:40 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:39:42 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:39:42 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:39:43 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:39:56 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-07-23 10:39:56 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 10:39
+2025-07-23 10:39:56 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-07-23 10:40:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:40:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:40:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:40:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:40:44 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:40:44 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:40:47 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:40:47 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:40:53 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:40:53 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:41:00 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:41:00 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:41:04 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-07-23 10:41:04 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-07-23 10:41:04 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-07-23 10:41:04 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-07-23 10:41:11 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-07-23 10:41:11 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-07-23 10:41:11 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-07-23 10:41:11 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-07-23 10:41:17 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-07-23 10:41:17 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-07-23 10:41:17 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-07-23 10:41:17 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-07-23 10:42:18 [wxauto] [DEBUG] [msg.py:79]  content: 11, length: 8
+2025-07-23 10:42:18 [wxauto] [DEBUG] [msg.py:79]  content: 11, length: 8
+2025-07-23 10:42:18 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 11
+2025-07-23 10:42:18 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 11
+2025-07-23 10:42:28 [wxauto] [DEBUG] [msg.py:79]  content: 22, length: 8
+2025-07-23 10:42:28 [wxauto] [DEBUG] [msg.py:79]  content: 22, length: 8
+2025-07-23 10:42:28 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 22
+2025-07-23 10:42:28 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 22
+2025-07-23 10:43:05 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:43:05 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:43:06 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:43:08 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:43:08 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:43:09 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:43:15 [wxauto] [DEBUG] [msg.py:79]  content: 22, length: 8
+2025-07-23 10:43:15 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 22
+2025-07-23 10:43:20 [wxauto] [DEBUG] [msg.py:79]  content: 33, length: 8
+2025-07-23 10:43:20 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 33
+2025-07-23 10:43:24 [wxauto] [DEBUG] [msg.py:79]  content: 44, length: 8
+2025-07-23 10:43:24 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 44
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:43:32 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:43:32 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:43:36 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:43:36 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:43:36 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:43:36 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:43:48 [wxauto] [DEBUG] [msg.py:79]  content: 11, length: 8
+2025-07-23 10:43:48 [wxauto] [DEBUG] [msg.py:79]  content: 11, length: 8
+2025-07-23 10:43:48 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 11
+2025-07-23 10:43:48 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 11
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:45:59 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:45:59 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:46:02 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:46:03 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:49:55 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:49:55 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:49:59 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:49:59 [wxauto] [DEBUG] [main.py:175]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-23 10:50:09 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-07-23 10:50:09 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 10:50
+2025-07-23 10:50:09 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-07-23 10:50:14 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-23 10:50:14 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-23 10:50:19 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-07-23 10:50:19 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-07-23 10:50:32 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-07-23 10:50:32 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-07-23 10:50:38 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-07-23 10:50:38 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-07-23 10:50:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:50:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:50:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:50:43 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:50:46 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-07-23 10:50:46 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-07-23 10:50:56 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-07-23 10:50:56 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-07-23 10:51:09 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:51:13 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:51:15 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:51:15 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:51:16 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:51:37 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:52:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:52:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 10:52:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 10:52:07 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 10:53:10 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 10:53:10 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 10:53:14 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:53:14 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:53:15 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:53:15 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:53:16 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:53:21 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:57:55 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 10:57:55 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:57:57 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:57:57 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:57:58 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:58:03 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:58:04 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:58:06 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:58:06 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:58:07 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:58:10 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 10:59:14 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:59:16 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:59:16 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:59:17 [wxauto] [DEBUG] [sessionbox.py:161]  未找到会话: 文件传输助手
+2025-07-23 10:59:38 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 10:59:40 [wxauto] [DEBUG] [sessionbox.py:123]  文件传输助手 完整匹配
+2025-07-23 10:59:40 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 10:59:40 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 10:59:41 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 10:59:45 [wxauto] [DEBUG] [msg.py:79]  content: 1, length: 8
+2025-07-23 10:59:45 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 10:59
+2025-07-23 10:59:46 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 1
+2025-07-23 10:59:52 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 11:01:21 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 11:01:21 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 11:01:23 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 11:01:23 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 11:01:24 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 11:01:33 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 11:04:59 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 11:04:59 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 11:05:01 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 11:05:01 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 11:05:02 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 11:05:08 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 11:09:04 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 11:09:04 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 11:09:07 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 11:09:08 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 11:09:09 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 11:09:09 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 11:09:10 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 11:09:19 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 11:11:32 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 11:11:32 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 11:11:33 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 11:11:33 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 11:11:34 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 11:11:51 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 07:59:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 07:59:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 07:59:21 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 07:59:21 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 07:59:22 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 07:59:22 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 07:59:23 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-07-23 08:00:34 [wxauto] [DEBUG] [msg.py:79]  content: 上班时间到了请注意发送打卡指令, length: 8
+2025-07-23 08:00:34 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 上班时间到了请注意发送打卡指令
+2025-07-23 08:00:38 [wxauto] [DEBUG] [msg.py:79]  content: 亮屏/息屏测试流程结束,请检状态, length: 8
+2025-07-23 08:00:38 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 亮屏/息屏测试流程结束,请检状态
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 08:25:18 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 08:25:18 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 08:27:24 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 08:27:24 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-07-23 08:27:24 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-07-23 08:27:24 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2025-07-23 13:58:16 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2025-07-23 13:58:16 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2025-07-23 13:58:19 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-07-23 13:58:19 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-07-23 13:58:21 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-07-23 13:58:21 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-07-23 13:58:22 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手

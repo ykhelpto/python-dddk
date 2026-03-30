@@ -1,0 +1,15 @@
+2025-06-30 16:03:07.061 sessionbox.py[243] _click -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2025-06-30 17:19:49.831 sessionbox.py[243] _click -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2025-07-02 08:32:38.312 sessionbox.py[243] _click -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2025-07-23 10:27:52.274 sessionbox.py[243] _click -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: 25-07-23 10:27:52.275 sessionbox.py[243] _click -> ListItemControlrsor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {}
+ControlType: ListItemControl}
+2025-07-23 10:33:04.423 chatbox.py[156] send_text -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2025-07-23 10:33:04.435 chatbox.py[62] _activate_editbox -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2025-07-23 10:33:04.724 chatbox.py[156] send_text -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2025-07-23 10:33:04.733 chatbox.py[62] _activate_editbox -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2025-07-23 10:33:05.021 chatbox.py[156] send_text -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2025-07-23 10:33:05.032 chatbox.py[62] _activate_editbox -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2025-07-23 10:33:05.328 chatbox.py[156] send_text -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2025-07-23 10:33:05.337 chatbox.py[62] _activate_editbox -> Can not move cursor. EditControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: EditControl}
+2026-02-02 10:38:32.412 sessionbox.py[245] _click -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2026-02-02 10:38:32.524 sessionbox.py[243] _click -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}

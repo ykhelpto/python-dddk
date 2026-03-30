@@ -1,0 +1,437 @@
+2025-06-30 11:57:05 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 11:57:05 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 11:57:08 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: 27号星期五下午4点半
+户口本  出生证明 租房合同  监护人身份证  保健手册  疫苗注射完毕证明
+户口本首页复印件
+户口本幼儿页复印件
+出生证明复印件
+监护人身份证每样复印两份
+宝宝一寸登记照两张 红底, length: 8
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:09 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:10 [wxauto] [DEBUG] [msg.py:79]  content: ?NG
+, length: 8
+2025-06-30 11:57:10 [wxauto] [DEBUG] [msg.py:79]  content: 塒NG
+, length: 8
+2025-06-30 11:57:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:10 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 11:57:18 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 11:57:18 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 11:57:21 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:21 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 11:57:21 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 11:57:21 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 11:57:21 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: 27号星期五下午4点半
+户口本  出生证明 租房合同  监护人身份证  保健手册  疫苗注射完毕证明
+户口本首页复印件
+户口本幼儿页复印件
+出生证明复印件
+监护人身份证每样复印两份
+宝宝一寸登记照两张 红底, length: 8
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: ?NG
+, length: 8
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: 塒NG
+, length: 8
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 11:57:22 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:04:06 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 13:04:06 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 13:04:08 [wxauto] [DEBUG] [sessionbox.py:123]  文件传输助手 完整匹配
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: 27号星期五下午4点半
+户口本  出生证明 租房合同  监护人身份证  保健手册  疫苗注射完毕证明
+户口本首页复印件
+户口本幼儿页复印件
+出生证明复印件
+监护人身份证每样复印两份
+宝宝一寸登记照两张 红底, length: 8
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:04:10 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:04:11 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:04:11 [wxauto] [DEBUG] [msg.py:79]  content: ?NG
+, length: 8
+2025-06-30 13:04:11 [wxauto] [DEBUG] [msg.py:79]  content: 塒NG
+, length: 8
+2025-06-30 13:04:11 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:04:11 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:04:11 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:04:11 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:17:04 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 13:17:04 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, True, False, 0.5
+2025-06-30 13:19:23 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 13:19:23 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, True, False, 0.5
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [视频], length: 15
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: 27号星期五下午4点半
+户口本  出生证明 租房合同  监护人身份证  保健手册  疫苗注射完毕证明
+户口本首页复印件
+户口本幼儿页复印件
+出生证明复印件
+监护人身份证每样复印两份
+宝宝一寸登记照两张 红底, length: 8
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:19:26 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: [文件], length: 21
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: ?NG
+, length: 8
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: 塒NG
+, length: 8
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:19:27 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 13:27:37 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 13:27:37 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, True, False, 0.5
+2025-06-30 13:27:40 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 13:27:41 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 13:27:41 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 13:27:42 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 13:27:52 [wxauto] [DEBUG] [msg.py:79]  content: 你好, length: 8
+2025-06-30 13:27:52 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 你好
+2025-06-30 13:28:01 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 13:28:24 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 14:17:34 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 14:17:34 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 14:17:34 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 14:17:34 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 14:21:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 14:21:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 14:21:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 14:21:38 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 14:22:26 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 14:22:26 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 14:22:26 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 14:22:26 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 14:23:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 14:23:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 14:23:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 14:23:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 14:41:28 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 14:41:28 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 14:41:29 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 14:41:29 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 14:41:30 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 14:41:49 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-06-30 14:41:49 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 14:41
+2025-06-30 14:41:49 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-06-30 14:42:21 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 14:42:21 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 14:42:21 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 14:42:21 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 14:42:34 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 14:42:34 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-06-30 14:42:42 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 14:45:32 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 14:45:37 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 14:45:37 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 14:45:39 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 14:45:39 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 14:45:39 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 14:45:48 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-06-30 14:45:48 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-06-30 14:46:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 14:46:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 14:46:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 14:46:22 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 14:46:34 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-06-30 14:46:34 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 14:46:34 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-06-30 14:46:35 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-06-30 14:56:25 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 15:12:10 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 15:13:10 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 15:13:10 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 15:13:11 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 15:13:12 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 15:13:12 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 15:13:22 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-06-30 15:13:22 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-06-30 15:13:58 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 15:13:58 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 15:13:58 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 15:13:58 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 15:14:11 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-06-30 15:14:11 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-06-30 15:14:11 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-06-30 15:14:11 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-06-30 15:14:11 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-06-30 15:14:11 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 15:14:11 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-06-30 15:14:11 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-06-30 15:14:11 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-06-30 15:14:11 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-06-30 15:14:11 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-06-30 15:14:11 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-06-30 15:14:42 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-06-30 15:14:42 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-06-30 15:15:17 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2025-06-30 15:15:17 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2025-06-30 15:15:17 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2025-06-30 15:15:17 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2025-06-30 15:15:29 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-06-30 15:15:29 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2025-06-30 15:15:29 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2025-06-30 15:15:29 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2025-06-30 15:15:30 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2025-06-30 15:15:30 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2025-06-30 15:15:30 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-06-30 15:15:30 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2025-06-30 15:15:30 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2025-06-30 15:15:30 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2025-06-30 15:15:30 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2025-06-30 15:15:30 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2025-06-30 15:16:10 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 15:16:16 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 15:16:16 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 15:16:17 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 15:16:17 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 15:16:18 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 15:16:24 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-06-30 15:16:24 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-06-30 15:16:28 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-06-30 15:16:28 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-06-30 15:16:40 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-06-30 15:16:40 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-06-30 15:16:42 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-06-30 15:16:42 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-06-30 15:16:45 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 15:17:17 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 15:17:19 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 15:17:20 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 15:17:21 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 15:17:21 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 15:17:21 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 15:17:25 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-06-30 15:17:25 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-06-30 15:17:29 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-06-30 15:17:29 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-06-30 15:17:41 [wxauto] [DEBUG] [msg.py:79]  content: 哈喽, length: 8
+2025-06-30 15:17:41 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 哈喽
+2025-06-30 15:17:51 [wxauto] [DEBUG] [msg.py:79]  content: 哈喽, length: 8
+2025-06-30 15:17:51 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 哈喽
+2025-06-30 15:17:55 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 15:18:25 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 15:18:28 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 15:18:28 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 15:18:30 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 15:18:30 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 15:18:30 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 15:18:46 [wxauto] [DEBUG] [msg.py:79]  content: 哈喽, length: 8
+2025-06-30 15:18:46 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 哈喽
+2025-06-30 15:18:51 [wxauto] [DEBUG] [msg.py:79]  content: 哈喽, length: 8
+2025-06-30 15:18:51 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 哈喽
+2025-06-30 15:22:18 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 15:22:27 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:01:58 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:02:30 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:03:04 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:03:04 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:03:05 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:03:05 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:03:06 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:27:00 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:27:03 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:27:51 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:27:54 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:29:00 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:29:01 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:29:02 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:29:02 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:29:03 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:29:05 [wxauto] [DEBUG] [wx.py:46]  监听消息失败：Traceback (most recent call last):
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 44, in _listener_listen
+    self._get_listen_messages()
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 203, in _get_listen_messages
+    msgs = chat.GetNewMessage()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 151, in GetNewMessage
+    if (_last_chat := self.ChatInfo().get('chat_name')) != self._last_chat:
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 85, in ChatInfo
+    return self.core.chatbox.get_info()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\ui\chatbox.py", line 89, in get_info
+    not isinstance(chat_name_control, uia.TextControl)
+                   ^^^^^^^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'chat_name_control' where it is not associated with a value
+
+2025-06-30 16:29:06 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:29:15 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:29:16 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:29:16 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:29:17 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:29:20 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:29:21 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:29:28 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:29:29 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:29:29 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:29:30 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:46:16 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:46:16 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:46:19 [wxauto] [DEBUG] [sessionbox.py:123]  文件传输助手 完整匹配
+2025-06-30 16:46:19 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:46:19 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:46:20 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:46:24 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:46:31 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:46:33 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:46:33 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:46:34 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:46:47 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:46:55 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:46:56 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:46:56 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:46:57 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:47:01 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:47:02 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:47:08 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:47:10 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:47:10 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:47:11 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:47:57 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:47:57 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:47:59 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:47:59 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:48:00 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:48:04 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:48:16 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:50:03 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:50:04 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:50:05 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:50:05 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:50:06 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:50:11 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:50:23 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:50:23 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:50:24 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:50:24 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:50:25 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:50:50 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:50:57 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:50:58 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:50:58 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:50:59 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:51:02 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:51:10 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:51:11 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:51:11 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:51:12 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:51:16 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2025-06-30 16:51:17 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:52:37 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:52:38 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:52:39 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:52:39 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:52:40 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:52:44 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:53:22 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:53:22 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 16:53:24 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 16:53:24 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 16:53:25 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 16:53:29 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:53:56 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 16:54:00 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 16:54:48 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 17:14:12 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 17:14:17 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 17:14:17 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 17:14:18 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 17:14:18 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 17:14:19 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 17:14:25 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 17:17:28 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 17:17:29 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 17:17:30 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 17:17:30 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 17:17:31 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 17:17:35 [wxauto] [DEBUG] [msg.py:79]  content: 上班时间到了请注意发送打卡指令, length: 8
+2025-06-30 17:17:35 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 17:17
+2025-06-30 17:17:35 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 上班时间到了请注意发送打卡指令
+2025-06-30 17:18:39 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 17:19:02 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 17:19:02 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 17:19:04 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 17:19:04 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 17:19:05 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 17:19:08 [wxauto] [DEBUG] [msg.py:79]  content: 上班时间到了请注意发送打卡指令, length: 8
+2025-06-30 17:19:08 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 上班时间到了请注意发送打卡指令
+2025-06-30 17:19:23 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 17:19:45 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 17:19:46 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 17:19:47 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 17:19:47 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 17:19:48 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 17:19:59 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 17:20:09 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 17:20:09 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 17:20:10 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 17:20:10 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2025-06-30 17:20:11 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2025-06-30 17:20:15 [wxauto] [DEBUG] [msg.py:79]  content: 下班时间到了请注意发送打卡指令, length: 8
+2025-06-30 17:20:15 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 下班时间到了请注意发送打卡指令
+2025-06-30 17:20:26 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown
+2025-06-30 20:04:38 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2025-06-30 20:04:38 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2025-06-30 20:04:39 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2025-06-30 20:04:39 [wxauto] [DEBUG] [main.py:181]  文件传输助手 获取到已存在的子窗口: <wxauto - WeChatSubWnd object("文件传输助手")>
+2025-07-01 08:04:43 [wxauto] [DEBUG] [msg.py:79]  content: 上班时间到了请注意发送打卡指令, length: 8
+2025-07-01 08:04:43 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 8:04
+2025-07-01 08:04:43 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 上班时间到了请注意发送打卡指令
+2025-07-01 08:28:22 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2025-07-01 08:28:22 [wxauto] [DEBUG] [wx.py:205]  [time base]获取到新消息：文件传输助手 - 8:28
+2025-07-01 08:28:22 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2025-07-01 08:28:25 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2025-07-01 08:28:25 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2025-07-01 08:33:25 [wxauto] [DEBUG] [wx.py:339]  wxauto("杨康") shutdown

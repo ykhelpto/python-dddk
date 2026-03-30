@@ -1,0 +1,133 @@
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'cHRM' 41 32
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'bKGD' 85 2
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'bKGD' 85 2 (unknown)
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tIME' 99 7
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'tIME' 99 7 (unknown)
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 118 18889
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19019 37
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19068 37
+2026-01-05 09:21:29 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'tEXt' 19117 40
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing AvifImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing BlpImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing BmpImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing BufrStubImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing CurImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing DcxImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing DdsImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing EpsImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing FitsImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing FliImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing FpxImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import FpxImagePlugin: No module named 'olefile'
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing FtexImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing GbrImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing GifImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing GribStubImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing Hdf5StubImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcnsImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing IcoImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing ImtImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing IptcImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing JpegImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing Jpeg2KImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing McIdasImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing MicImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:402]  Image: failed to import MicImagePlugin: No module named 'olefile'
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpegImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing MpoImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing MspImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PalmImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcdImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PcxImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PdfImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PixarImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PngImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PpmImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing PsdImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing QoiImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing SgiImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing SpiderImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing SunImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing TgaImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing TiffImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing WebPImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing WmfImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing XbmImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing XpmImagePlugin
+2026-01-05 09:21:29 [PIL.Image] [DEBUG] [Image.py:399]  Importing XVThumbImagePlugin
+2026-01-05 09:21:33 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2026-01-05 09:21:33 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2026-01-05 09:21:34 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2026-01-05 09:21:34 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2026-01-05 09:21:35 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2026-01-05 09:21:40 [wxauto] [DEBUG] [wx.py:46]  监听消息失败：Traceback (most recent call last):
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 44, in _listener_listen
+    self._get_listen_messages()
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 203, in _get_listen_messages
+    msgs = chat.GetNewMessage()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 150, in GetNewMessage
+    self._last_chat = self.ChatInfo().get('chat_name')
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\wx.py", line 85, in ChatInfo
+    return self.core.chatbox.get_info()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\ui\chatbox.py", line 85, in get_info
+    for chat_name_control, depth in walk:
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\uiautomation.py", line 7777, in WalkControl
+    child = lastControl.GetNextSiblingControl()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.conda\envs\py_3.12\Lib\site-packages\wxauto\uiautomation.py", line 5858, in GetNextSiblingControl
+    ele = _AutomationClient.instance().ViewWalker.GetNextSiblingElement(self.Element)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ctypes.COMError: (-2147220991, '事件无法调用任何订户', (None, None, None, 0, None))
+
+2026-01-05 09:21:41 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
+2026-01-05 09:23:03 [wxauto] [DEBUG] [wx.py:31]  开始监听
+2026-01-05 09:23:03 [wxauto] [DEBUG] [sessionbox.py:63]  切换聊天窗口: 文件传输助手, False, False, 0.5
+2026-01-05 09:23:05 [wxauto] [DEBUG] [main.py:179]  文件传输助手 切换到聊天窗口: 文件传输助手
+2026-01-05 09:23:05 [wxauto] [DEBUG] [sessionbox.py:147]  打开独立窗口: 文件传输助手
+2026-01-05 09:23:06 [wxauto] [DEBUG] [sessionbox.py:151]  找到会话: 文件传输助手
+2026-01-05 09:23:26 [wxauto] [DEBUG] [msg.py:79]  content: 小爱打卡, length: 8
+2026-01-05 09:23:26 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 小爱打卡
+2026-01-05 09:23:34 [wxauto] [DEBUG] [msg.py:79]  content: 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s), length: 8
+2026-01-05 09:23:34 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡设备已经连接,请稍后正在打卡中,预计打卡耗时(40s)
+2026-01-05 09:23:41 [wxauto] [DEBUG] [msg.py:79]  content: 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s), length: 8
+2026-01-05 09:23:41 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已启动钉钉,正在等待钉钉完全唤醒预计耗时(10s)
+2026-01-05 09:23:52 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s), length: 8
+2026-01-05 09:23:52 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到工作台,正在等待工作台完全唤醒预计耗时(5s)
+2026-01-05 09:23:59 [wxauto] [DEBUG] [msg.py:79]  content: 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s), length: 8
+2026-01-05 09:23:59 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 已跳转到打卡界面,正在等待自动打卡,预计耗时(10s)
+2026-01-05 09:24:01 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2026-01-05 09:24:01 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2026-01-05 09:24:01 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2026-01-05 09:24:01 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2026-01-05 09:24:10 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2026-01-05 09:24:10 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2026-01-05 09:24:16 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2026-01-05 09:24:16 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2026-01-05 09:24:23 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请审核..., length: 8
+2026-01-05 09:24:23 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请审核...
+2026-01-05 09:24:30 [wxauto] [DEBUG] [msg.py:79]  content: 截图, length: 8
+2026-01-05 09:24:30 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 截图
+2026-01-05 09:24:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IHDR' 16 13
+2026-01-05 09:24:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'sBIT' 41 4
+2026-01-05 09:24:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:780]  b'sBIT' 41 4 (unknown)
+2026-01-05 09:24:31 [PIL.PngImagePlugin] [DEBUG] [PngImagePlugin.py:200]  STREAM b'IDAT' 57 8192
+2026-01-05 09:24:38 [wxauto] [DEBUG] [msg.py:79]  content: 正在准备重新截图, length: 8
+2026-01-05 09:24:38 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 正在准备重新截图
+2026-01-05 09:24:44 [wxauto] [DEBUG] [msg.py:79]  content: 打卡结束,请稍后正在发送打卡截图,预计耗时(6s), length: 8
+2026-01-05 09:24:44 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡结束,请稍后正在发送打卡截图,预计耗时(6s)
+2026-01-05 09:24:50 [wxauto] [DEBUG] [msg.py:79]  content: [图片], length: 11
+2026-01-05 09:24:50 [wxauto] [DEBUG] [wx.py:205]  [self image]获取到新消息：文件传输助手 - [图片]
+2026-01-05 09:24:57 [wxauto] [DEBUG] [msg.py:79]  content: 手动截图结束,请审核..., length: 8
+2026-01-05 09:24:57 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 手动截图结束,请审核...
+2026-01-05 09:25:07 [wxauto] [DEBUG] [msg.py:79]  content: 通过, length: 8
+2026-01-05 09:25:07 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 通过
+2026-01-05 09:25:15 [wxauto] [DEBUG] [msg.py:79]  content: 核验通过,正在结束打卡流程, length: 8
+2026-01-05 09:25:15 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 核验通过,正在结束打卡流程
+2026-01-05 09:25:21 [wxauto] [DEBUG] [msg.py:79]  content: 打卡流程已结束, length: 8
+2026-01-05 09:25:21 [wxauto] [DEBUG] [wx.py:205]  [self text]获取到新消息：文件传输助手 - 打卡流程已结束
+2026-01-05 09:25:31 [wxauto] [DEBUG] [wx.py:197]  窗口 文件传输助手 已关闭，移除监听
