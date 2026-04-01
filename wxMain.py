@@ -361,9 +361,8 @@ if __name__ == '__main__':
             time.sleep(60 * 1 - sec_now)
             isWarnDK = False
             isAutoDK = False
-            if hour_now == 1:  #新增每天凌晨清除日志
+            if hour_now == 1 and min_now==10:  #新增每天凌晨清除日志
                 ui_mw.clearLog()
-                break
         pass
 
 ''' 
